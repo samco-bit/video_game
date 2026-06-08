@@ -1,0 +1,148 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>8c3266b0-b2a3-43fa-9147-0f823e929f68</ProjectGuid>
+    <ProjectHome>.</ProjectHome>
+    <StartupFile>video_game.py</StartupFile>
+    <SearchPath>
+    </SearchPath>
+    <WorkingDirectory>.</WorkingDirectory>
+    <OutputPath>.</OutputPath>
+    <Name>video_game</Name>
+    <RootNamespace>video_game</RootNamespace>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="Images\" />
+    <Folder Include="Images\boss\atk\" />
+    <Folder Include="Images\boss\hurt\" />
+    <Folder Include="Images\enemyAnim\" />
+    <Folder Include="Images\enemyAnim\enemyWalk\" />
+    <Folder Include="Images\boss\" />
+    <Folder Include="Images\bossLaser\" />
+    <Folder Include="Images\upgrades\" />
+    <Folder Include="Images\playerAnim\" />
+    <Folder Include="Images\playerAnim\attack\" />
+    <Folder Include="Images\playerAnim\attack\firebolt\" />
+    <Folder Include="Images\playerAnim\attack\firebolt\thrown\" />
+    <Folder Include="Images\playerAnim\walk\" />
+    <Folder Include="Images\upgrades\cycle\" />
+    <Folder Include="Images\upgrades\speed\" />
+    <Folder Include="music\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Images\background.png" />
+    <Content Include="Images\bossLaser\blast.png" />
+    <Content Include="Images\bossLaser\blink_out.png" />
+    <Content Include="Images\bossLaser\warn.png" />
+    <Content Include="Images\boss\atk\attack_1.png" />
+    <Content Include="Images\boss\atk\attack_2.png" />
+    <Content Include="Images\boss\atk\attack_3.png" />
+    <Content Include="Images\boss\atk\attack_4.png" />
+    <Content Include="Images\boss\atk\attack_5.png" />
+    <Content Include="Images\boss\atk\attack_6.png" />
+    <Content Include="Images\boss\Centipede.png" />
+    <Content Include="Images\boss\hurt\Centipede_hurt.png" />
+    <Content Include="Images\cola_test.png" />
+    <Content Include="Images\enemyAnim\enemyWalk\Knight_walk_1.png" />
+    <Content Include="Images\enemyAnim\enemyWalk\Knight_walk_2.png" />
+    <Content Include="Images\enemyAnim\enemyWalk\Knight_walk_3.png" />
+    <Content Include="Images\enemyAnim\enemyWalk\Knight_walk_4.png" />
+    <Content Include="Images\enemyAnim\enemyWalk\Knight_walk_5.png" />
+    <Content Include="Images\enemyAnim\enemyWalk\Knight_walk_6.png" />
+    <Content Include="Images\enemyAnim\enemyWalk\Knight_walk_7.png" />
+    <Content Include="Images\enemyAnim\enemyWalk\Knight_walk_8.png" />
+    <Content Include="Images\enemyAnim\enemyWalk\Left_Knight_1.png" />
+    <Content Include="Images\enemyAnim\enemyWalk\Left_Knight_2.png" />
+    <Content Include="Images\enemyAnim\enemyWalk\Left_Knight_3.png" />
+    <Content Include="Images\enemyAnim\enemyWalk\Left_Knight_4.png" />
+    <Content Include="Images\enemyAnim\enemyWalk\Left_Knight_5.png" />
+    <Content Include="Images\enemyAnim\enemyWalk\Left_Knight_6.png" />
+    <Content Include="Images\enemyAnim\enemyWalk\Left_Knight_7.png" />
+    <Content Include="Images\enemyAnim\enemyWalk\Left_Knight_8.png" />
+    <Content Include="Images\groundSurface.png" />
+    <Content Include="Images\gameBackground.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\Fire_attack_1.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\Fire_attack_2.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\Fire_attack_3.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\Fire_attack_4.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\Fire_attack_5.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\Fire_attack_6.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\Fire_attack_7.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\Fire_attack_8.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\Fire_attack_left_1.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\Fire_attack_left_2.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\Fire_attack_left_3.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\Fire_attack_left_4.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\Fire_attack_left_5.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\Fire_attack_left_6.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\Fire_attack_left_7.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\Fire_attack_left_8.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\thrown\Projectile_fire_1.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\thrown\Projectile_fire_10.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\thrown\Projectile_fire_11.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\thrown\Projectile_fire_12.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\thrown\Projectile_fire_2.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\thrown\Projectile_fire_3.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\thrown\Projectile_fire_4.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\thrown\Projectile_fire_5.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\thrown\Projectile_fire_6.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\thrown\Projectile_fire_7.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\thrown\Projectile_fire_8.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\thrown\Projectile_fire_9.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\thrown\Projectile_left_fire_1.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\thrown\Projectile_left_fire_10.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\thrown\Projectile_left_fire_11.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\thrown\Projectile_left_fire_12.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\thrown\Projectile_left_fire_2.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\thrown\Projectile_left_fire_3.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\thrown\Projectile_left_fire_4.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\thrown\Projectile_left_fire_5.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\thrown\Projectile_left_fire_6.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\thrown\Projectile_left_fire_7.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\thrown\Projectile_left_fire_8.png" />
+    <Content Include="Images\playerAnim\attack\firebolt\thrown\Projectile_left_fire_9.png" />
+    <Content Include="Images\playerAnim\walk\Left_walk_1.png" />
+    <Content Include="Images\playerAnim\walk\Left_walk_2.png" />
+    <Content Include="Images\playerAnim\walk\Left_walk_3.png" />
+    <Content Include="Images\playerAnim\walk\Left_walk_4.png" />
+    <Content Include="Images\playerAnim\walk\Left_walk_5.png" />
+    <Content Include="Images\playerAnim\walk\Left_walk_6.png" />
+    <Content Include="Images\playerAnim\walk\Walk_1.png" />
+    <Content Include="Images\playerAnim\walk\Walk_2.png" />
+    <Content Include="Images\playerAnim\walk\Walk_3.png" />
+    <Content Include="Images\playerAnim\walk\Walk_4.png" />
+    <Content Include="Images\playerAnim\walk\Walk_5.png" />
+    <Content Include="Images\playerAnim\walk\Walk_6.png" />
+    <Content Include="Images\stars.png" />
+    <Content Include="Images\upgrades\buy.png" />
+    <Content Include="Images\upgrades\cycle\next_arrow.png" />
+    <Content Include="Images\upgrades\cycle\prev_arrow.png" />
+    <Content Include="Images\upgrades\cycle\skip_up.png" />
+    <Content Include="Images\upgrades\damage_1.png" />
+    <Content Include="Images\upgrades\speed\speed_1.png" />
+    <Content Include="Images\upgrades\speed\speed_2.png" />
+    <Content Include="music\background.wav" />
+    <Content Include="music\bossLeadUp.mp3" />
+    <Content Include="music\fireball.mp3" />
+    <Content Include="music\laser.mp3" />
+    <Content Include="music\money.mp3" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
+  <!-- Uncomment the CoreCompile target to enable the Build command in
+       Visual Studio and specify your pre- and post-build commands in
+       the BeforeBuild and AfterBuild targets below. -->
+  <!--<Target Name="CoreCompile" />-->
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+</Project>
