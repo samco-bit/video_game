@@ -23,13 +23,12 @@ WHITE = (255,255,255)
 
 window = pygame.display
 screen = window.set_mode((1000,500))
-clock = pygame.time.Clock()
 
 #
 
 
 pygame.display.set_caption('Rogue Wizards II')
- 
+
 
 #CHECKS TO SEE WHAT KIND OF ANIM TO RUN A WELL AS CONDITIONS FOR ATTACKS
 #// CONDITIONALS
@@ -836,13 +835,9 @@ while True:
                 screen.blit(congrats_text, (100,100))
                 if playerDeath == 0:
                     player_death_text = basic_Font.render("Rank: Wizard Master (0 deaths)", False, (255,255,255))
-                elif playerDeath >= 1 and playerDeath <= 2:
-                    player_death_text = basic_Font.render(f"Rank: Elder - Deaths: {playerDeath}", False, (255,255,255))
-                elif playerDeath >= 3 and playerDeath <= 7:
-                    player_death_text = basic_Font.render(f"Rank: Average - Deaths: {playerDeath}", False, (255,255,255))
-                elif playerDeath >= 8:
-                    player_death_text = basic_Font.render(f"Rank: Apprentice - Deaths: {playerDeath}", False, (255,255,255))
-
+                else:
+                    player_death_text = basic_Font.render(f"Deaths: {playerDeath}", False, (255,255,255))
+         
                 screen.blit(player_death_text, (100,200))
                 shot_text = basic_Font.render(f"Travelled: {shots}px", False, (255,255,255))
                 screen.blit(shot_text, (100,300))
@@ -1131,6 +1126,6 @@ while True:
             elif fireWiz.getBox().x == 890:
                 fireWiz.x = 890 
 
-    clock.tick(1000)
+    
     pygame.display.update()
 
