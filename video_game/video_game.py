@@ -2,7 +2,7 @@ from itertools import count
 import time
 
 import pygame,sys,os,random
-from pygame import draw
+from pygame import Clock, draw
 from pygame.locals import *
 from pygame.transform import scale
 
@@ -16,6 +16,8 @@ from pygame.transform import scale
 
 #UPGRADES COST KILL AMOUNTS
 
+
+
 pygame.init()
 
 BLACK = (0,0,0) #For colorkey
@@ -24,7 +26,8 @@ WHITE = (255,255,255)
 window = pygame.display
 screen = window.set_mode((1000,500))
 
-#
+clock = pygame.time.Clock()
+clock.get_time()
 
 
 pygame.display.set_caption('Rogue Wizards II')
@@ -70,9 +73,9 @@ attack_rect = attack_text.get_rect(center=(500, 150))
 attack_text2 = options_Font.render('Hit space and an arrow key (then release) to shoot faster', False, (255,255,255))
 attack_rect2 = attack_text2.get_rect(center=(500, 200))
 
-rogue_text = options_Font.render('At the end of a round you will gain a new scroll containing upgrades', False, (255,255,255))
+rogue_text = options_Font.render('Press escape to navigate to the upgrades tab', False, (255,255,255))
 rogue_rect = rogue_text.get_rect(center=(500, 250))
-rogue_text2 = options_Font.render('upgrades explained on the scroll see example below', False, (255,255,255))
+rogue_text2 = options_Font.render('upgrades may need to be held down to confirm your purchase', False, (255,255,255))
 rogue_rect2 = rogue_text2.get_rect(center=(500, 300))
 
 game_note = options_Font.render('NOTE: you must shoot right once to make lefts collisions work', False, (255,255,255))
@@ -1127,5 +1130,6 @@ while True:
                 fireWiz.x = 890 
 
     
+    clock.tick(650) #550 Potential Framecap perfect??  Attempt 650, counter boss lag
     pygame.display.update()
 
